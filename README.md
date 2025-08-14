@@ -6,7 +6,7 @@ The objective of this task is to **learn how to preprocess and analyze text data
 ---
 
 ## 📂 Dataset
-- **Type:** Tweet sentiment or movie reviews dataset  
+- **Type:** Tweet sentiment or movie reviews dataset  (https://www.kaggle.com/code/shubhamptrivedi/sentiment-analysis-on-imdb-movie-reviews)
 - **Format:** CSV / JSON  
 - **Purpose:** To practice preprocessing steps and perform textual analysis.  
 
